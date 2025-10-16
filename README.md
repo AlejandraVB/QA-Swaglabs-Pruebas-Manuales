@@ -26,7 +26,7 @@ El objetivo fue asegurar que las funcionalidades críticas de inicio de sesión,
 Se desarrollaron diferentes conjuntos de pruebas para validar la aplicación Swag Labs:  
 
 📥 **Acceder a los casos de prueba:**  
-[🧾 Ver archivo en Google Sheets](https://docs.google.com/spreadsheets/d/1Xlh76aRlGjP9pV07Yect6-j3vuXJPqH5SLG2GRAF-k8/edit?usp=sharing)
+[![Excel](https://img.shields.io/badge/🧾_Casos_de_Prueba_Manual-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1Xlh76aRlGjP9pV07Yect6-j3vuXJPqH5SLG2GRAF-k8/edit?usp=sharing)
 
 
 ---
